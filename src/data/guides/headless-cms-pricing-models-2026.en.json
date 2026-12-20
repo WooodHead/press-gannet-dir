@@ -1,0 +1,109 @@
+{
+  "slug": "headless-cms-pricing-models-2026",
+  "title": "Headless CMS Pricing Models Explained (2026)",
+  "summary": "Compare per-seat SaaS, flat repository tiers, metered API/CDN add-ons, and open-source self-hosted licensing before signing an annual contract.",
+  "updatedAt": "2026-12-20",
+  "sections": [
+    {
+      "heading": "The four core pricing models in 2026",
+      "paragraphs": [
+        "Most headless CMS sticker prices look low until real teams add editors, extra locales, staging spaces, or higher CDN traffic. Comparing vendors fairly requires separating how each platform scales its bill rather than comparing entry prices side by side.",
+        "Across verified 2026 public pricing schedules, nearly every platform falls into one of four models: per-seat SaaS, flat-tiered plans scoped to a space or repository, hybrid base plans with unit-rate overages, or self-hosted software priced by infrastructure or an annual commercial license."
+      ],
+      "bullets": [
+        "Per-seat SaaS: Monthly cost grows linearly with editor count, sometimes with a hard seat ceiling or a flat monthly cap (Sanity Growth, BaseHub, Builder.io, Wisp CMS, Baserow, NocoDB, Teable).",
+        "Flat-tiered plans: One fixed fee covers a bundle of seats, entries, API requests, bandwidth, and locales inside a single space, project, or repository (Contentful, Storyblok, Hygraph, Prismic, Strapi Cloud, ButterCMS, Cosmic, BCMS).",
+        "Hybrid base plus unit add-ons: A predictable base subscription paired with published per-unit charges for extra seats, records, locales, or bandwidth (Caisy, Contento Pro, TinaCMS Team, Prismic CDN overages).",
+        "Self-hosted open-source and commercial licenses: $0 core software under MIT, BSD-3-Clause, or Apache-2.0 — or source-available terms like MSCL-1.0-GPL and AGPL-3.0 — plus annual licenses like Craft CMS and Statamic. Hosting, backups, and security updates sit outside the license price."
+      ]
+    },
+    {
+      "heading": "Per-seat SaaS pricing and seat caps",
+      "paragraphs": [
+        "Per-seat pricing works well for small teams where only three to five people edit content, because you avoid paying for large unused enterprise bundles. Costs jump quickly once marketers, translators, legal reviewers, and external agencies all need editor accounts.",
+        "Always check whether a per-seat plan adds separate metered usage fees, includes a monthly cap, or applies a sharp annual discount. Those three terms dramatically change your 12-month bill at 15 editors."
+      ],
+      "bullets": [
+        "Sanity: Free covers up to 20 seats, 2 public datasets, unlimited locales, 100K API calls/mo, 10 GB bandwidth, and 10,000 records. Growth costs $15/seat/mo (up to 50 seats) plus usage overages (exact overage unit rates are not listed in the public summary). 5 seats = $75/mo ($900/yr) base; 15 seats = $225/mo ($2,700/yr) base.",
+        "NocoDB Plus: $12/seat/mo billed annually ($15/seat/mo monthly, 20% discount), capped at $108/mo for unlimited seats (50,000 records). 5 seats = $60/mo ($720/yr). At 9 seats you hit the $108/mo cap ($1,296/yr), so 15 seats still cost $108/mo.",
+        "Baserow Premium: $10/user/mo annual ($12/user/mo monthly, 17% discount, 50,000 rows, 20 GB). 5 seats = $50/mo ($600/yr); 15 seats = $150/mo ($1,800/yr). Free tier includes 3,000 rows and 2 GB storage.",
+        "Teable: Pro is $13/seat/mo annual ($24/seat/mo monthly, 44% discount, 250,000 rows); Business is $20/seat/mo annual ($36/seat/mo monthly). On Pro annual, 5 seats = $65/mo ($780/yr) and 15 seats = $195/mo ($2,340/yr). On Pro monthly, 15 seats reach $360/mo ($4,320/yr).",
+        "BaseHub Team: $15/user/mo billed monthly, including unlimited blocks, 500K API requests, and 500 GB storage (personal free tier available). 5 seats = $75/mo; 15 seats = $225/mo.",
+        "Builder.io: Free lists 1 user (up to 5) with 60 credits/mo. Pro is $24/user/mo (up to 5 seats), and the listed Team tier is $40/user/mo (up to 20 seats). 5 seats on Pro = $120/mo; 15 seats on Team = $600/mo.",
+        "Wisp CMS: Free forever with attribution; Pro removes attribution at $16/user/mo (5 seats = $80/mo; 15 seats = $240/mo)."
+      ]
+    },
+    {
+      "heading": "Flat-tiered plans: spaces, projects, and repositories",
+      "paragraphs": [
+        "Flat-tiered plans bundle seats and delivery quotas into step functions. When your workload sits near the top of a bracket, flat tiers often beat per-seat plans by a wide margin. When one single dimension crosses a cap — even by a few editors or one extra locale — your bill leaps to the next tier or into a custom enterprise quote.",
+        "Pay close attention to the billing unit. Vendors sell flat tiers per space, per project, per repository, or per site. Running two separate brands or staging production sites can quietly double or triple your invoice."
+      ],
+      "bullets": [
+        "Contentful: Free ($0) caps at 5 seats, 100K API calls/mo, 50 GB CDN, and 2 locales. Lite is $300/mo (20 seats, 1M API, 100 GB CDN, 3 locales). An additional Lite space adds +$850/mo, bringing two Lite spaces to $1,150/mo ($13,800/yr).",
+        "Storyblok: Starter Free (1–2 seats, 100K API, 100 GB traffic, 2 locales); Growth $91/mo annual or $99/mo monthly (5 seats, 1M API, 400 GB, 2 locales); Growth Plus $320/mo annual or $349/mo monthly (15 seats, 5M API, 1 TB).",
+        "Hygraph: Hobby Free (3 seats, 2 locales, 10 components); Growth from $199/mo (10 seats, 3 locales). Anything beyond Growth requires a custom quote.",
+        "Prismic (per repository, annual): Free (1 user, 4M API, 100 GB CDN, 2 locales); Starter $10/mo (3 users, 3 locales); Small $25/mo (7 users, 4 locales); Medium $150/mo (25 users, 5M API, 1 TB CDN, 5 locales); Platinum $675/mo (10M API, 1 TB CDN).",
+        "Strapi Cloud (per project): Starter $29/mo annual ($35 mo; 100K API, 50 GB); Pro $75/mo annual ($90 mo; 1M API, 500 GB); Business $375/mo annual ($450 mo; 10M API, 1 TB).",
+        "ButterCMS: Free (50K API, 100 GB, 50 posts / 100 records); Basic $71/mo (100K API, 250 GB, 200 records); Advanced $224/mo (500K API, 500 GB, 1,000 records); Business $359/mo (1M API, 1 TB, 3 locales).",
+        "Cosmic: Free (2 seats, 1 bucket, 1,000 objects); Builder $89/mo annual ($99 mo, $1,069/yr; 3 seats, 5K objects); Team $269/mo annual ($299 mo, $3,229/yr; 5 seats, 20K objects); Business $449/mo annual ($499 mo, $5,389/yr; 10 seats, 50K objects).",
+        "BCMS (unlimited seats and locales): Free (100 entries, 10 GB); Pro $66/mo annual ($79 mo; 5K entries, 250 GB); Scale $166/mo annual ($199 mo; 50K entries, 1 TB). Flat $66/mo stays unchanged at 5 or 15 seats.",
+        "Lightweight site & editorial tiers: Framer CMS (Free 5 GB; Basic $10/mo ann, 2 collections, 50 GB; Pro $30/mo ann, 200 GB; localization sold separately); Webflow CMS ($25/mo ann, 50 GB, 2,000 records); CloudCannon ($49/mo ann Standard, 3 users; $300/mo ann Team, 15 users); Ghost(Pro) ($15 Starter / $29 Publisher / $199 Business ann).",
+        "Upper-tier flat plans: Zesty.io Free (1 seat + $9/mo up to 5 seats, 5 GB, 3K API), Start Up $475/mo (3–15 seats, 100 GB, 10K API), Enterprise $3,500/mo. Agility CMS Starter $1,425/mo annual (10 users, 50K entries, 1 TB) and Pro $2,850/mo annual (25–50 users, 250K entries, 5 TB)."
+      ]
+    },
+    {
+      "heading": "Hybrid base-plus-overage models",
+      "paragraphs": [
+        "A growing subset of vendors publish a modest base tier paired with transparent unit add-ons. This avoids both the linear expense of strict per-seat pricing and the cliff-edge shock of hard-capped tiers.",
+        "For procurement teams preparing 24-month budgets, published overage rate cards are far easier to model than 'contact sales' upgrades because you can calculate exact incremental costs for every new market or editor cohort."
+      ],
+      "bullets": [
+        "Caisy Growth: $49/mo base includes 12 seats, 4 locales, 20,000 entries, 500 GB bandwidth, and 10M API calls. Published add-ons are +$10/seat, +$20 per 10,000 entries, +$15/locale, and +$60 per 1 TB bandwidth ($0.06/GB). At 15 seats within base limits, Caisy costs $79/mo ($948/yr).",
+        "Contento Pro: Community is free (5 seats, 5,000 records). Pro is $40/mo ($480/yr) with 10 seats included and 10,000 records, then +$9/mo per extra seat. At 15 seats, Pro totals $85/mo ($1,020/yr).",
+        "TinaCMS Cloud Team: Apache-2.0 OSS is free; Cloud Free covers 2 users and 100 GB. Team is $24/project/mo annual ($290/yr) or $29/mo monthly, including 3 seats and 500 GB bandwidth, plus $90/yr ($7.50/mo) per extra seat up to 10 seats. A 10-seat annual Team project costs $920/yr ($290 + 7 × $90). Business is $249/mo annual ($2,990/yr, up to 25 seats, 1 TB).",
+        "Prismic bandwidth overage: Starter ($10/mo), Small ($25/mo), and Medium ($150/mo) charge $0.30/GB beyond included CDN bandwidth. Platinum ($675/mo) lowers overage to $0.25/GB."
+      ]
+    },
+    {
+      "heading": "Open-source, commercial licenses, and EUR-priced vendors",
+      "paragraphs": [
+        "A $0 license never equals a $0 total cost of ownership. Self-hosted headless CMS options remove vendor seat and API markups, but shift cloud hosting, database backups, CDN egress, version upgrades, monitoring, and SSO configuration onto your engineering team.",
+        "Before approving an open-source CMS, have legal or procurement confirm the exact license terms. Permissive licenses differ sharply from source-available and strong copyleft licenses, especially for agencies or SaaS products embedding the CMS."
+      ],
+      "bullets": [
+        "Permissive $0 self-hosted cores: Strapi (MIT core), TinaCMS (Apache-2.0), Payload CMS (MIT), Filament (MIT), Wagtail (BSD-3-Clause), Decap CMS (MIT), Sveltia CMS (MIT), KeystoneJS (MIT), django CMS (MIT), Orchard Core (BSD-3-Clause), and Webiny (MIT core). All exclude hosting costs.",
+        "Source-available and copyleft options: Directus uses MSCL-1.0-GPL (with a Free Open Innovation Grant for qualifying teams), and its managed Cloud runs $89/mo annual ($99 mo, 3 seats) for Core and $588/mo annual ($698 mo, 10 seats) for Team. Webstudio uses AGPL-3.0 self-hosted (Cloud Pro is $15/mo annual). NocoDB uses a Sustainable Use license.",
+        "Self-hosted annual commercial licenses: Craft CMS is free for Solo (1 user), $279 year 1 for Team (up to 5 seats) plus $99/yr updates, and $399 year 1 for Pro plus $99/yr updates. Statamic Pro is $349 year 1 per single site (unlimited users, headless API, multi-site) plus $99/yr renewals.",
+        "EUR-published vendors requiring USD quotes: DatoCMS lists €149/mo annual (€199/mo monthly) for Professional, Prepr lists €299/mo base, and Squidex lists €19–€500/mo (self-hosted edition available). Request written USD quotes or hedge currency variance before finalizing budgets."
+      ]
+    },
+    {
+      "heading": "Annual vs. monthly discounts and contract traps",
+      "paragraphs": [
+        "Most CMS vendors incentivize annual prepayment with discounts ranging from 8% to 44%. Locking in an annual contract only saves money if your seat count, traffic, and locale list stay inside that tier for the full 12 months.",
+        "Review renewal and expansion clauses carefully before signing, because several common contract terms erase the apparent annual discount."
+      ],
+      "bullets": [
+        "Verified annual discounts: Teable Pro saves 44% ($13 vs $24/seat/mo); NocoDB (20%, $12 vs $15), DropInBlog (20%), and Plasmic (20%); Siteleaf (19%); Strapi Cloud (~17%, $29/$75/$375 vs $35/$90/$450), TinaCMS (17%, $24/$249 vs $29/$299), and Baserow (17%, $10 vs $12); BCMS (16%, $66/$166 vs $79/$199); Directus Cloud (~10%, $89/$588 vs $99/$698) and Cosmic (10%, $89/$269/$449 vs $99/$299/$499); Storyblok (~8%, $91/$320 vs $99/$349).",
+        "Multi-space multiplier trap: Contentful Lite is $300/mo for the first space, but each additional Lite space is +$850/mo. Separate regional or brand spaces change total spend faster than editor headcount.",
+        "Non-downgradable seat commitments: On annual per-seat plans, adding temporary agency contractors mid-year can commit you to paying for those seats through renewal unless contract terms explicitly allow seat reductions.",
+        "Hard-cap 'Custom quote' walls: Platforms without published tiers above mid-market (Contentful above Lite, Hygraph above Growth, Sanity above 50 seats) can trigger steep negotiation jumps once you exceed a single cap."
+      ]
+    },
+    {
+      "heading": "How to choose the right model and verify your budget",
+      "paragraphs": [
+        "Start by listing your 24-month peaks rather than today's launch numbers: peak editor seats (including contractors), total records, monthly API calls, CDN bandwidth in GB, number of locales, and number of separate spaces or repositories.",
+        "The figures in this guide reflect verified vendor list prices as of December 20, 2026 and are provided for budgeting reference only, not formal procurement quotes or legal licensing advice."
+      ],
+      "bullets": [
+        "Small editorial team (1–5 seats, 1–2 locales): Check Prismic Starter ($10/mo) or Small ($25/mo), Framer CMS ($10–$30/mo), Webflow CMS ($25/mo), Ghost(Pro) ($15–$29/mo), or Strapi Cloud Starter ($29/mo ann).",
+        "Growing SaaS with many editors (10–25 seats, 3–4 locales): Favor flat seat-friendly plans like BCMS Pro ($66/mo ann, unlimited seats and locales), Caisy ($49/mo base + $10/extra seat), Contento Pro ($40/mo + $9/extra seat), or NocoDB Plus ($108/mo capped).",
+        "Agency managing multiple isolated sites: Favor per-repo or commercial single-site licenses like Prismic ($10–$25/mo per repo), Statamic Pro ($349 yr 1 + $99/yr), or Craft CMS ($279–$399 yr 1 + $99/yr) over $850/mo extra spaces.",
+        "Engineering-heavy teams with DevOps capacity: Evaluate MIT, BSD-3-Clause, or Apache-2.0 self-hosted cores (Strapi, Payload CMS, TinaCMS, Wagtail, KeystoneJS) after adding realistic hosting, backup, and engineering maintenance budgets.",
+        "Model every scenario before buying: Test the free 10-platform Excel sample on PressGannet, unlock the $12 one-time Pro Procurement Workbook (5-sheet live-formula calculator covering all verified commercial USD tiers, open-source licenses, and a weighted RFP rubric), or submit a CMS for priority pricing verification via the $29 one-time Featured Vendor Listing."
+      ]
+    }
+  ]
+}

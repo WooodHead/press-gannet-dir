@@ -1,0 +1,104 @@
+{
+  "slug": "api-calls-bandwidth-locales-overage-math",
+  "title": "API Calls, Bandwidth & Locales: Real Overage Math",
+  "summary": "Walk through verified 2026 tier jumps across Contentful, Sanity, Storyblok, Prismic, Hygraph, and Caisy as traffic and locales expand.",
+  "updatedAt": "2026-12-20",
+  "sections": [
+    {
+      "heading": "Why overage bills catch teams off guard",
+      "paragraphs": [
+        "Most CMS budget surprises come from crossing one quiet quota while the rest of the account looks barely used. A five-person marketing team might stay well below its seat limit yet still trigger a $200+ monthly jump by launching a third language or serving uncached pages during a campaign spike.",
+        "To forecast accurately, separate platforms with unit-rate overages (where you pay only for the slice you exceed) from platforms with hard caps (where crossing one line forces a full tier upgrade or a custom quote)."
+      ],
+      "bullets": [
+        "Single-metric cliff: On Contentful Free, moving from 5 to 6 seats, 100K to 101K API calls, 50 to 51 GB CDN bandwidth, or 2 to 3 locales moves the bill from $0 to $300/mo ($3,600/yr) in one step.",
+        "Locale cliff: On Storyblok, both Starter ($0) and Growth ($91/mo annual or $99/mo monthly) cap at 2 locales. Adding a 3rd locale forces an upgrade past Growth into Growth Plus ($320/mo annual or $349/mo monthly).",
+        "Unit-rate predictability: Caisy ($49/mo base) and Prismic ($10–$675/mo) publish explicit extra-unit rates so finance teams can calculate gradual growth rather than absorbing sudden jumps.",
+        "Undisclosed overages: Sanity Growth charges $15/seat/mo plus usage overages, but exact overage unit rates are not listed in the PressGannet catalog summary — confirm current unit prices directly on Sanity's contract schedule before scaling heavy traffic."
+      ]
+    },
+    {
+      "heading": "API request ceilings and caching math",
+      "paragraphs": [
+        "API request limits vary by more than 300× across verified 2026 self-serve plans, from 3,000 requests/mo on Zesty.io Free to 10M requests/mo on Caisy Growth, Strapi Cloud Business, and Prismic Platinum. Because front-end architecture controls how often a page hits the CMS, engineering choices often matter more than traffic volume.",
+        "The illustrative calculation below uses a 100,000 monthly page-view site to show how caching turns an expensive API crisis into a modest Starter workload."
+      ],
+      "bullets": [
+        "Verified API caps across platforms: Zesty.io (3K Free, 10K Start Up at $475/mo); ButterCMS (50K Free, 100K Basic $71, 500K Advanced $224, 1M Business $359); Contentful (100K Free, 1M Lite $300); Sanity (100K Free); Strapi Cloud (100K Starter $29 ann / $35 mo, 1M Pro $75 ann / $90 mo, 10M Business $375 ann / $450 mo); Storyblok (100K Starter, 1M Growth $91 ann / $99 mo, 5M Growth Plus $320 ann / $349 mo); BaseHub (500K Team at $15/user/mo); Prismic (4M Free/Starter/Small, 5M Medium $150, 10M Platinum $675); Caisy (10M on $49/mo base).",
+        "Uncached SSR baseline (illustrative): 100,000 page views × 3 CMS API calls per page (body, navigation/footer, related items) = 300,000 calls/mo. That immediately breaks every 100K cap (Contentful Free, Storyblok Starter, Strapi Starter, ButterCMS Basic).",
+        "Bot, preview, and rebuild surge (illustrative): Multiply 300,000 uncached calls by 5× during crawlers, live editor previews, or repeated CI builds and traffic hits 1.5M calls/mo. That breaks every 1M ceiling (Contentful Lite $300/mo, Storyblok Growth $99/mo, Strapi Pro $90/mo, ButterCMS Business $359/mo).",
+        "With 90% CDN/ISR cache hit rate (illustrative): 300,000 origin calls fall to roughly 30,000 origin CMS calls/mo (plus build and preview traffic), keeping the exact same 100,000-view site safely below 100K entry caps."
+      ]
+    },
+    {
+      "heading": "CDN bandwidth overages: Prismic vs. hard-capped tiers",
+      "paragraphs": [
+        "Media-heavy marketing sites and ecommerce landing pages usually hit CDN bandwidth caps before API call caps. When a vendor publishes a per-GB overage fee, run the break-even calculation against the next flat tier before upgrading preemptively.",
+        "Prismic offers the clearest break-even example among verified 2026 rate cards because it publishes exact per-GB bandwidth overage rates on every paid plan."
+      ],
+      "bullets": [
+        "Prismic Small vs. Medium break-even: Small is $25/mo (7 users, 4M API, 100 GB CDN, 4 locales) with $0.30/GB overage. Medium is $150/mo (25 users, 5M API, 1,000 GB CDN, 5 locales) with $0.30/GB overage. The monthly price gap is $125, which equals 416.67 GB of overage ($125 ÷ $0.30). Break-even sits near 517 GB total bandwidth per month.",
+        "Prismic at 500 GB total (400 GB overage): Small costs $25 + (400 × $0.30) = $145/mo ($1,740/yr), slightly below Medium at $150/mo ($1,800/yr).",
+        "Prismic at 600 GB total (500 GB overage): Small costs $25 + (500 × $0.30) = $175/mo ($2,100/yr). Upgrading to Medium ($150/mo) saves $25/mo ($300/yr) while adding 18 more seats, 1 extra locale, and 1M extra API calls.",
+        "Prismic at 1,500 GB (1.5 TB) total: Medium costs $150 + (500 × $0.30) = $300/mo ($3,600/yr). Platinum costs $675 + (500 × $0.25) = $800/mo ($9,600/yr), so Platinum only makes sense when API volume exceeds 5M calls/mo.",
+        "Hard-capped bandwidth reference points: Webflow CMS (50 GB); Framer CMS (50 GB Basic / 200 GB Pro); Contentful (50 GB Free / 100 GB Lite); Strapi Cloud (50 GB / 500 GB / 1 TB); BCMS (10 GB Free / 250 GB Pro / 1 TB Scale); TinaCMS (100 GB Free / 500 GB Team / 1 TB Business); Storyblok (100 GB Free / 400 GB Growth / 1 TB Growth Plus); ButterCMS (100 GB / 250 GB / 500 GB / 1 TB)."
+      ]
+    },
+    {
+      "heading": "The locale expansion cliff",
+      "paragraphs": [
+        "Adding languages looks trivial to a product team planning regional expansion, yet locale caps trigger some of the steepest price jumps in headless CMS pricing. Many entry and mid-tier plans cap strictly at two or three locales.",
+        "Assuming a steady workload of 5 seats, 5,000 records, 500K API calls, and 100 GB bandwidth, here is what happens as you step from 2 locales up to 5."
+      ],
+      "bullets": [
+        "2 → 3 locales: Contentful jumps from Free ($0, cap 2) to Lite ($300/mo, cap 3). Hygraph jumps from Hobby ($0, cap 2) to Growth ($199/mo, cap 3). Storyblok jumps from Growth ($91 ann / $99 mo, cap 2) past a 2-locale wall into Growth Plus ($320 ann / $349 mo) — an extra $229/mo annual ($2,748/yr) or $250/mo monthly ($3,000/yr) just for one language.",
+        "Mid-tier 3-locale alternatives: ButterCMS Business ($359/mo) explicitly includes 3 locales. Prismic Small ($25/mo) covers up to 4 locales. Caisy ($49/mo base) covers up to 4 locales. BCMS Pro ($66/mo ann / $79 mo) and Sanity Free (plus Growth $15/seat + usage) offer unlimited locales.",
+        "3 → 4 locales: Contentful Lite (cap 3), Hygraph Growth (cap 3), and ButterCMS Business (cap 3) all push buyers into custom quotes. Prismic Small ($25/mo), Caisy ($49/mo), and BCMS Pro ($66/mo ann) absorb the 4th locale at $0 extra.",
+        "4 → 5 locales: Prismic jumps from Small ($25/mo, cap 4) to Medium ($150/mo, cap 5), adding +$125/mo ($1,500/yr). Caisy adds 1 extra locale for +$15/mo ($64/mo total if other limits fit). BCMS Pro ($66/mo ann) adds $0.",
+        "Add-on note on Framer CMS: Localization is sold as a separate paid add-on not priced in the catalog summary; confirm current per-locale pricing before adopting Framer for multi-region sites."
+      ]
+    },
+    {
+      "heading": "Worked example: 20 seats, 40K entries, 5M API, 1.5 TB BW, 8 locales",
+      "paragraphs": [
+        "Testing vendors on a single realistic growth scenario exposes hidden walls far faster than reading feature checklists. Consider a growing international brand with 20 editor seats, 40,000 content entries, 5M monthly API calls, 1,500 GB (1.5 TB) CDN bandwidth, and 8 locales.",
+        "Only platforms with transparent overage math let you estimate this exact workload from published 2026 USD pricing without waiting on a sales proposal."
+      ],
+      "bullets": [
+        "Caisy line-by-line calculation: $49 base (includes 12 seats, 20K entries, 10M API, 500 GB BW, 4 locales) + 8 extra seats × $10 ($80) + 2 extra 10K entry blocks × $20 ($40) + 4 extra locales × $15 ($60) + 1,000 GB extra BW × $0.06/GB ($60, matching +$60/1 TB) = $289/mo ($3,468/yr).",
+        "Contentful Lite: Exceeds Lite caps on API calls (5M vs 1M), bandwidth (1.5 TB vs 100 GB), and locales (8 vs 3). Result: Custom quote.",
+        "Hygraph Growth ($199/mo): Exceeds Growth caps on seats (20 vs 10) and locales (8 vs 3). Result: Custom quote.",
+        "Storyblok Growth Plus ($320 ann / $349 mo): API fits (5M), but seats (20 vs 15) and bandwidth (1.5 TB vs 1 TB) exceed published limits. Result: Custom quote.",
+        "Prismic Medium ($150/mo) / Platinum ($675/mo): Medium covers 25 seats, 5M API, and 1 TB (+$150 overage at 1.5 TB), but caps at 5 locales — pushing an 8-locale site to Custom quote. Verify with Prismic whether Platinum carries an unstated locale limit.",
+        "BCMS Scale ($166 ann / $199 mo): Seats and locales are unlimited and entries fit (40K vs 50K), but bandwidth exceeds the 1 TB cap by 500 GB — confirm overage or Custom pricing with the vendor.",
+        "Sanity Growth: Seat base alone is 20 × $15 = $300/mo ($3,600/yr), plus usage overages for 5M API calls and 1.5 TB bandwidth (exact overage unit rates require direct vendor confirmation)."
+      ]
+    },
+    {
+      "heading": "Multi-space, multi-repo, and entry-count multipliers",
+      "paragraphs": [
+        "Traffic and locales are not the only silent multipliers. Teams frequently split brands, regional storefronts, or staging workflows across isolated spaces — and underestimate how fast total record counts grow once localized copies, drafts, and structured components count as separate entries.",
+        "Compare the cost of running two isolated production environments and confirm record limits across platforms before migrating your content model."
+      ],
+      "bullets": [
+        "Running 2 separate environments: Contentful Lite is $300 + $850 extra space = $1,150/mo ($13,800/yr). Prismic requires two separate repos: 2 × Starter = $20/mo ($240/yr), or 2 × Medium = $300/mo ($3,600/yr). Strapi Cloud bills per project: 2 × Pro annual = $150/mo ($1,800/yr), or monthly = $180/mo ($2,160/yr).",
+        "Tight entry/record ceilings: BCMS Free (100 entries) and Pro (5,000), Scale (50,000); Cosmic Free (1K objects), Builder (5K), Team (20K), Business (50K); ButterCMS Free (50 posts / 100 records), Basic (200), Advanced (1,000); Webflow CMS (2,000 records); Spinal CMS Pro (1,000 entries at $39/mo).",
+        "Mid-to-large database ceilings: Contento (5K Community / 10K Pro); Sanity Free (10K records); Caisy (20K base + $20 per extra 10K entries); NocoDB Plus (50K records); Baserow Premium (50K rows); Agility CMS Starter (50K entries at $1,425/mo ann) and Pro (250K entries at $2,850/mo ann); Teable Pro (250K rows)."
+      ]
+    },
+    {
+      "heading": "Pre-renewal checklist and stress-testing your workload",
+      "paragraphs": [
+        "Before approving an annual headless CMS renewal or expansion, run a quick engineering audit and stress-test your numbers at 2× expected growth. A single afternoon of caching fixes frequently prevents a full tier jump.",
+        "All prices cited here reflect published vendor list prices verified as of December 20, 2026 for budgeting reference only — confirm live overage rates and multi-year caps directly in each vendor's formal order form."
+      ],
+      "bullets": [
+        "Cache before upgrading: Implement ISR or edge CDN caching so routine page views never hit the CMS origin API repeatedly.",
+        "Offload heavy media: Serve large videos and high-resolution downloads from dedicated object storage or image CDNs when CMS bandwidth overages hit $0.25–$0.30/GB.",
+        "Audit webhooks and preview loops: Cap automated rebuild frequency and exclude bot traffic from dynamic SSR routes that trigger uncached CMS queries.",
+        "Negotiate written overage ceilings: Ask vendors to confirm unit overage prices, alert thresholds at 80% usage, and renewal price-increase caps before signing.",
+        "Run your own math in Excel: Start with the free 10-platform Excel sample on PressGannet, or unlock the $12 one-time Pro Procurement Workbook (5 live-formula tabs covering all verified commercial USD tiers, open-source licenses, dynamic seats/records/API/BW/locale inputs, and an RFP rubric). CMS vendors requesting priority pricing verification can use the $29 one-time Featured Vendor Listing."
+      ]
+    }
+  ]
+}

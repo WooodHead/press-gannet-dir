@@ -1,0 +1,111 @@
+{
+  "slug": "self-hosted-cms-strapi-directus-payload-tco",
+  "title": "Self-Hosted CMS TCO: Strapi, Directus & Payload",
+  "summary": "Separate $0 open-source software licenses from real hosting, upgrade, backup, and legal review costs across Strapi, Directus, Payload CMS, and key self-hosted alternatives — using verified PressGannet catalog pricing and license data.",
+  "updatedAt": "2026-12-20",
+  "sections": [
+    {
+      "heading": "1. Why \"$0 Open Source\" Is Never $0 in Year 1",
+      "paragraphs": [
+        "Open-source licensing eliminates the upfront vendor subscription fee, not the cost of running a production content system. In PressGannet's catalog, every self-hosted entry labeled $0 explicitly excludes infrastructure: typical hosting is excluded, so confirm cloud provider rates for your region, redundancy target, and database tier before approving a budget.",
+        "Teams that compare a $0 software label directly against a $99/mo or $199/mo managed SaaS plan routinely underestimate 12-month and 36-month total cost of ownership (TCO). Beyond cloud bills, self-hosting shifts ongoing security patching, database maintenance, media storage, and major-version upgrade labor onto your engineering team."
+      ],
+      "bullets": [
+        "Hosting & database excluded: compute containers, managed SQL/NoSQL databases, staging environments, and failover replicas are billed separately — confirm cloud provider rates directly.",
+        "Media storage & delivery: object storage, image resizing workers, and CDN egress grow with traffic even when the CMS software license is $0.",
+        "Backups & disaster drills: automated snapshots, cross-region retention, and periodic restore tests require setup and monitoring time.",
+        "Upgrades & security patches: major CMS releases, dependency updates, and breaking plugin changes consume recurring developer hours every quarter.",
+        "Enterprise access controls: SSO/SAML, audit logs, review workflows, and dedicated SLA support often sit outside free core editions under separate commercial terms."
+      ]
+    },
+    {
+      "heading": "2. Head-to-Head: Strapi vs Directus vs Payload CMS",
+      "paragraphs": [
+        "Strapi, Directus, and Payload CMS represent three distinct self-hosted approaches in the PressGannet catalog. All three allow teams to run on their own infrastructure, yet their licenses, managed Cloud availability, and commercial escalation paths differ sharply.",
+        "Directus in particular warrants close procurement reading: unlike MIT-licensed Strapi core and Payload CMS, Directus carries the MSCL-1.0-GPL source license and offers a free Open Innovation Grant for qualifying teams. Verify eligibility and usage terms with legal counsel before treating it as unrestricted free software."
+      ],
+      "bullets": [
+        "Strapi — MIT (core): JavaScript/TypeScript headless CMS. Self-hosted core is $0 under MIT (typical hosting excluded; confirm cloud provider rates). Official Strapi Cloud is billed per project at Starter $35/mo ($29/mo annual, 100k API calls, 50 GB bandwidth), Pro $90/mo ($75/mo annual, 1M API calls, 500 GB bandwidth), and Business $450/mo ($375/mo annual, 10M API calls, 1,000 GB bandwidth) — annual billing saves ~17%.",
+        "Directus — MSCL-1.0-GPL: Database-first backend and headless CMS with no-code interface plus REST and GraphQL APIs. Self-hosted under MSCL-1.0-GPL; qualifying teams may apply for the free Open Innovation Grant. Official Directus Cloud runs Core at $99/mo ($89/mo annual, up to 3 seats) and Team at $698/mo ($588/mo annual, up to 10 seats).",
+        "Payload CMS — MIT: TypeScript and React headless CMS and application framework. Catalog lists self-hosted $0 under MIT (typical hosting excluded; confirm cloud provider rates) with no verified managed Cloud tier listed in PressGannet's catalog.",
+        "3-year managed software check (excluding custom overages and add-ons): Strapi Cloud Pro totals $2,700 over 36 months on annual billing ($3,240 monthly); Directus Cloud Core totals $3,204 over 36 months on annual billing ($3,564 monthly), while Directus Team totals $21,168 annual ($25,128 monthly). Self-hosted MIT/MSCL options carry $0 base fee only before hosting, support, and engineering time.",
+        "Multi-project multiplication: Strapi Cloud bills per project, so three separate production sites require three Starter/Pro/Business subscriptions unless consolidated into one instance."
+      ]
+    },
+    {
+      "heading": "3. License Compliance Check Before Legal Signs Off",
+      "paragraphs": [
+        "Procurement teams often group all downloadable CMS products under the label \"open source.\" In reality, PressGannet's verified catalog spans permissive licenses, core-only open licenses, source-available commercial grants, copyleft licenses, and paid self-hosted software licenses.",
+        "Before committing engineering time to a self-hosted build, pass the exact license identifier to legal review — especially when redistributing software, embedding a CMS inside a paid SaaS product, or running for an enterprise parent above vendor revenue thresholds."
+      ],
+      "bullets": [
+        "Permissive OSS (MIT / BSD-3-Clause / Apache-2.0): Payload CMS (MIT), Ghost (MIT), django CMS (MIT), KeystoneJS (MIT), Decap CMS (MIT), Sveltia CMS (MIT), Wagtail (BSD-3-Clause), Orchard Core (BSD-3-Clause), and TinaCMS (Apache-2.0). Generally straightforward for internal and commercial builds — retain license notices.",
+        "Core-only MIT labels — MIT (core): Strapi, Webiny, and Baserow release their core platforms under MIT. Confirm which governance, SSO, or enterprise modules remain proprietary or require a paid agreement before building requirements around them.",
+        "MSCL-1.0-GPL (Directus): Review source-license conditions closely rather than assuming standard MIT permissions. Check whether your organization qualifies for the free Open Innovation Grant or needs a commercial agreement.",
+        "AGPL-3.0 (Webstudio): Copyleft network license. If your team modifies Webstudio and exposes it to users over a network, confirm source-disclosure obligations with counsel, or evaluate Webstudio Cloud Pro ($15/mo billed yearly).",
+        "Sustainable Use (NocoDB): Source-available license rather than a standard permissive MIT license. Confirm commercial redistribution and internal SaaS limits before choosing self-hosted deployment over NocoDB Cloud."
+      ]
+    },
+    {
+      "heading": "4. Paid Self-Hosted Licenses vs Zero-Fee OSS",
+      "paragraphs": [
+        "Not every self-hosted CMS is $0. Commercial self-hosted licenses such as Craft CMS and Statamic charge a modest upfront license plus predictable annual renewal fees for updates, while keeping full infrastructure control on your side.",
+        "For small and mid-sized teams that want vendor-funded core development without per-seat SaaS jumps, these flat licenses can be cheaper over three years than commercial cloud tiers — though typical hosting is still excluded, so confirm cloud provider rates separately."
+      ],
+      "bullets": [
+        "Craft CMS (self-hosted commercial license): Solo is free for a single user. Team License costs $279 in Year 1 (up to 5 seats) plus $99/yr for updates — $477 over 3 years. Pro License costs $399 in Year 1 plus $99/yr for updates — $597 over 3 years. Hosting excluded.",
+        "Statamic (self-hosted Laravel / flat-file commercial license): Core tier is free while in development. Single-site Pro License costs $349 in Year 1 (unlimited users, headless API, multi-site support) plus $99/yr renewals — $547 over 3 years. Hosting excluded.",
+        "Predictability advantage: compare $477–$597 over 3 years in software fees (plus hosting) against per-seat SaaS such as Sanity Growth ($15/seat/mo up to 50 seats plus usage overages, which equals $2,700/yr at 15 seats before overages) or Storyblok Growth ($99/mo monthly / $91/mo annual, $3,276 over 3 years on annual billing).",
+        "When licenses win: agencies and product teams managing a single site with stable traffic and an existing PHP/Laravel ops stack often save substantially with Craft CMS or Statamic versus metered SaaS.",
+        "Watch add-on ecosystems: paid commercial plugins and theme licenses can add annual renewal line items — request a complete plugin quote before finalizing Year 1 budgets."
+      ]
+    },
+    {
+      "heading": "5. Cloud-Hosted Companions: When Managed Beats Self-Hosting",
+      "paragraphs": [
+        "When engineering time is scarcer than software budget, official managed Cloud editions let you keep the underlying open-source data model while offloading patching, uptime, and upgrades to the vendor.",
+        "Review PressGannet's verified Cloud pricing carefully before choosing managed hosting: seat caps, bandwidth allowances, and project counts create sharp step-ups at team scale."
+      ],
+      "bullets": [
+        "Strapi Cloud: Starter $35/mo ($29/mo ann, 100k API, 50 GB), Pro $90/mo ($75/mo ann, 1M API, 500 GB), Business $450/mo ($375/mo ann, 10M API, 1 TB) per project.",
+        "Directus Cloud: Core $99/mo ($89/mo ann, 3 seats) and Team $698/mo ($588/mo ann, 10 seats) — a steep jump between 3 and 10 seats, making self-hosted evaluation worthwhile above 3 editors.",
+        "Ghost(Pro) (yearly billed): Starter $15/mo (1 staff seat, 1k members), Publisher $29/mo (3 staff seats), Business $199/mo (15 staff seats). Best suited for editorial publications and paid newsletters.",
+        "TinaCMS Cloud (Apache-2.0 OSS): Cloud Free (2 users, 100 GB bandwidth); Team $29/mo ($24/mo ann, $290/yr, 3 seats + $90/yr per extra seat up to 10, 500 GB BW); Business $299/mo ($249/mo ann, $2,990/yr, up to 25 seats, 1 TB BW). At 10 seats, Team annual reaches $920/yr.",
+        "Webstudio Cloud Pro: $15/mo billed yearly (unlimited sites, 100k page views), offering a low-cost managed path for teams that want to avoid AGPL-3.0 self-hosting obligations.",
+        "Database-style content backends: Baserow Cloud Premium costs $10/user/mo annual ($12/mo monthly, 50k rows, 20 GB); NocoDB Cloud Plus costs $12/seat/mo annual ($15/mo monthly) capped at $108/mo for unlimited seats (50k records). For 15 annual seats under 50k rows, Baserow totals $1,800/yr vs NocoDB's capped $1,296/yr."
+      ]
+    },
+    {
+      "heading": "6. Practical TCO Worksheet & Non-Software Cost Categories",
+      "paragraphs": [
+        "Build your comparison around a standardized 12-month and 36-month worksheet before taking numbers to finance. Avoid inserting invented hosting figures from blog posts: leave infrastructure cells linked to written quotes from your actual cloud provider, noting explicitly that typical hosting is excluded from OSS catalog labels.",
+        "If you want a ready-made spreadsheet rather than assembling formulas by hand, PressGannet offers a free sample workbook (10 commercial and 6 open-source rows) and a $12 one-time Pro Procurement Workbook — a 5-sheet live-formula Excel file covering all verified commercial USD tiers, open-source licenses, dynamic calculator inputs, and a weighted RFP rubric."
+      ],
+      "bullets": [
+        "Line 1 — Software or license fee: $0 OSS, flat self-hosted license (Craft CMS, Statamic), official Cloud tier, or SaaS subscription.",
+        "Line 2 — Production & staging hosting: compute, database, media storage, and CDN egress confirmed directly with your cloud provider.",
+        "Line 3 — Backup, monitoring & security tooling: automated DB snapshots, uptime alerting, log retention, and secret management.",
+        "Line 4 — Initial setup & ongoing engineering hours: multiply realistic internal or agency hourly rates by setup, quarterly patching, and major-version upgrades.",
+        "Line 5 — Commercial add-ons & legal review: SSO/SAML, audit logs, plugin renewals, and legal review for non-permissive licenses (MSCL-1.0-GPL, AGPL-3.0, Sustainable Use).",
+        "Line 6 — Switching & exit buffer: export testing, schema portability, and parallel hosting window if migrating later.",
+        "Vendor transparency option: CMS vendors seeking priority verification of their pricing page and featured placement eligibility in PressGannet can request a $29 one-time Featured Vendor Listing review."
+      ]
+    },
+    {
+      "heading": "7. Matching Other Self-Hosted & Git-Based CMS Options to Your Stack",
+      "paragraphs": [
+        "The cheapest self-hosted CMS is usually the runtime your engineers already maintain in production. Introducing a second backend language solely to save $50/mo on SaaS often creates higher long-term staffing and incident-response costs.",
+        "Use the verified catalog shortlist below to align self-hosted options with existing team skills — remembering that typical hosting is excluded across all $0 entries and cloud provider rates must be confirmed separately."
+      ],
+      "bullets": [
+        "Python / Django teams: Wagtail (BSD-3-Clause) and django CMS (MIT) both offer $0 self-hosted licenses with mature Django conventions.",
+        ".NET teams: Orchard Core (BSD-3-Clause) provides a $0 self-hosted CMS and application framework for Microsoft stacks.",
+        "Node.js GraphQL teams: KeystoneJS (MIT) offers a programmable GraphQL API back-end alongside Strapi (MIT core) and Payload CMS (MIT).",
+        "Core-MIT web platform alternative: Webiny (MIT core) targets structured publishing and multi-channel delivery; verify which features require commercial licensing.",
+        "Git-based Markdown workflows: Decap CMS (MIT), Sveltia CMS (MIT, modern successor to Netlify/Decap CMS), and TinaCMS (Apache-2.0) store content in Git without a traditional CMS database.",
+        "Publishing & newsletters: Ghost (MIT) pairs a publishing CMS with built-in newsletters and paid subscriptions, self-hosted free or managed via Ghost(Pro).",
+        "Spreadsheet/database workflows: Baserow (MIT core) and NocoDB (Sustainable Use) work well for structured internal ops or directory data when paired with a frontend API consumer."
+      ]
+    }
+  ]
+}

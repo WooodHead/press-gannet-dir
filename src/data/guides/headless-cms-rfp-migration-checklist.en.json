@@ -1,0 +1,107 @@
+{
+  "slug": "headless-cms-rfp-migration-checklist",
+  "title": "Headless CMS RFP & Migration Checklist",
+  "summary": "A practical vendor questionnaire and migration checklist covering workload sizing, data export rights, preview workflows, webhook limits, contract renewal caps, and rollback readiness — grounded in verified PressGannet catalog pricing and license terms.",
+  "updatedAt": "2026-12-20",
+  "sections": [
+    {
+      "heading": "1. Lock Down Workload Numbers Before Requesting Quotes",
+      "paragraphs": [
+        "Most headless CMS RFP estimates fail before vendors reply because buyers ask for generic quotes instead of sharing realistic 12-month and 24-month volume ranges. Across PressGannet's catalog, a small shift in seats, locales, API requests, or bandwidth regularly triggers a jump of several hundred dollars per month.",
+        "Attach one concise sizing sheet to every vendor inquiry so replies compare identical workloads rather than starter tiers that expire three months after launch."
+      ],
+      "bullets": [
+        "Seats by role: separate active editors, developers, and occasional read-only reviewers. Verify whether Sanity Growth ($15/seat/mo up to 50 seats plus overages), Directus Cloud (Core 3 seats vs Team 10 seats), or unlimited-seat options like BCMS ($66/mo ann Pro, $166/mo ann Scale) or Statamic Pro ($349 yr 1 + $99/yr) fit best.",
+        "Total records & content types: confirm whether your archive crosses hard caps — for example, BCMS Pro caps at 5,000 entries vs Scale 50,000, Webflow CMS 50GB caps at 2,000 records, and Agility CMS Starter ($1,425/mo ann) includes 50,000 entries vs Pro ($2,850/mo ann) at 250,000.",
+        "API calls & CDN bandwidth: request pricing at both launch volume and 2x peak traffic. Compare Storyblok Growth ($99/mo monthly / $91/mo ann, 1M API, 400 GB BW) vs Growth Plus ($349/mo monthly / $320/mo ann, 5M API, 1 TB BW), and Prismic Medium ($150/mo, 5M API, 1 TB BW) vs Platinum ($675/mo, 10M API, 1 TB BW).",
+        "Locales & multi-brand projects: count planned launch languages plus next year's markets. Hygraph Growth starts from $199/mo with 3 locales (10 seats); ButterCMS Business ($359/mo) includes 3 locales; Caisy ($49/mo base: 12 seats, 4 locales, 20k entries, 500 GB BW, 10M API) publishes explicit add-ons (+$10/seat, +$20/10k entries, +$15/locale, +$60/1 TB BW).",
+        "Real overage math example (Caisy): adding +3 seats (+$30), +2 locales (+$30), +10k entries (+$20), and +500 GB BW (+$30 at $0.06/GB) lifts the $49/mo base plan to $159/mo ($1,908/yr). Ask every vendor to price your identical growth step in writing."
+      ]
+    },
+    {
+      "heading": "2. Data Ownership, Export Formats & Exit Strategy",
+      "paragraphs": [
+        "Lock-in rarely comes from basic text fields; it comes from proprietary rich-text blocks, CDN-bound media assets, relational links, and missing export APIs. Put exit questions inside the RFP while vendors still want your contract — not 60 days before renewal.",
+        "Compare API-first SaaS exports against Git-backed and self-hosted tools where your team already controls repository files or the underlying database."
+      ],
+      "bullets": [
+        "Full structured export: can you export 100% of content entries, drafts, localized variants, version history, and schema definitions via API or CLI in JSON/CSV without vendor intervention?",
+        "Media & asset portability: do exports include original binary files and stable filenames, or only expiring signed CDN links?",
+        "Rich-text & component fidelity: verify how nested blocks, custom embeds, and tables serialize (Markdown, HTML, or documented JSON AST) before migrating thousands of articles.",
+        "Post-cancellation retrieval window: confirm in writing how many days after contract termination your team keeps read-only export access before deletion, and whether any exit fee applies.",
+        "Git & self-hosted exit baseline: Git-based options like Decap CMS (MIT), Sveltia CMS (MIT), TinaCMS (Apache-2.0), CloudCannon ($49 Standard / $300 Team /mo annual), and Statamic ($349 Pro yr 1 + $99/yr) keep source content readable directly in version control; MIT self-hosted databases (Payload CMS, Strapi core, Wagtail, django CMS) give direct database dump access."
+      ]
+    },
+    {
+      "heading": "3. Editorial Workflows, Preview & Collaboration Gates",
+      "paragraphs": [
+        "A technically strong API can still stall adoption if marketers wait on engineers to preview a draft or fix a broken landing page. Test real publishing flows during procurement and verify which collaboration features require upgrades to custom enterprise quotes.",
+        "Visual editors, API-first platforms, and core-open self-hosted CMS products each split free and paid governance features differently."
+      ],
+      "bullets": [
+        "Live & branch preview: confirm how editors preview unpublished drafts, localized variants, and scheduled campaigns across staging and production frontends without exposing draft keys publicly.",
+        "Role-based permissions & approvals: check whether granular roles (writer, reviewer, publisher, locale-only editor) and mandatory approval stages are included in your quoted tier or restricted to enterprise contracts.",
+        "Core vs enterprise modules: on MIT (core) platforms such as Strapi, Webiny, and Baserow, verify in writing whether SSO/SAML, audit logs, and workflow stages require a commercial license.",
+        "Visual composition fit: if marketing owns landing-page layout, test visual platforms such as Storyblok ($99–$349/mo), Prismic ($10–$675/mo per repo), Builder.io ($24–$40/user/mo), Plasmic ($39–$399/mo ann), Webflow CMS ($25/mo ann), or Framer CMS ($10–$30/mo ann) alongside API-first systems.",
+        "Revision history & restore: ask how long content revisions remain restorable, whether editors can diff two versions field by field, and whether deleting a parent item warns about linked references."
+      ]
+    },
+    {
+      "heading": "4. APIs, Webhooks, Rate Limits & Integration Ceilings",
+      "paragraphs": [
+        "Hidden API throttling and weak webhook reliability often surface only after launch during peak traffic or bulk imports. Ask vendors to attach exact technical limits to the pricing quote so engineering can validate caching and rebuild designs ahead of time.",
+        "Remember that uncached frontend requests and chatty webhook triggers directly increase metered bills on API- and bandwidth-capped tiers."
+      ],
+      "bullets": [
+        "Rate limits & burst ceilings: request documented REST/GraphQL read and write limits per second and per minute, plus exact HTTP status behavior and retry-after headers when throttled.",
+        "Webhook delivery & retries: verify max webhooks per project, timeout windows, retry backoff counts, payload signing (HMAC) support, and whether bulk publishes batch events or trigger thousands of rebuilds.",
+        "Metered overage awareness: check CDN and API limits carefully on plans like ButterCMS ($71 Basic / $224 Advanced / $359 Business, 100k–1M API), Cosmic ($99 Builder / $299 Team / $499 Business), Zesty.io ($475 Start Up with 10k API / 100 GB BW vs $3,500 Enterprise), and Prismic overages ($0.30/GB bandwidth, or $0.25/GB on Platinum).",
+        "Caching & invalidation latency: ask how quickly updates propagate through the vendor CDN edge and whether tag-based or per-entry invalidation webhooks are supported.",
+        "AI / MCP & automation access: several catalog vendors (including Directus, Cosmic, BCMS, and Webstudio) reference MCP or AI-agent workflows. Confirm API scoping, read/write permissions, and data-training opt-out clauses before connecting agents to production content."
+      ]
+    },
+    {
+      "heading": "5. Contract Terms, Renewal Caps, Licensing & Currency Risk",
+      "paragraphs": [
+        "A competitive Year 1 quote can double by Year 3 if seat definitions, overage billing, renewal caps, or foreign-exchange terms go unexamined. Treat commercial riders as mandatory RFP attachments alongside feature checklists.",
+        "Even self-hosted licenses carry renewal and compliance terms that belong in the same procurement file."
+      ],
+      "bullets": [
+        "Annual vs monthly commitment: verify actual discounts before signing a 12-month lock-in — catalog discounts include ~17% on Strapi Cloud, TinaCMS, and Baserow, ~16% on BCMS, ~20% on NocoDB, ~10% on Directus Cloud Core, and ~44% on Teable Pro ($13/seat/mo ann vs $24/mo monthly).",
+        "Renewal price cap: negotiate a written ceiling (for example, fixed renewal pricing or capped annual increase) and notice window for non-renewal so Year 2 quotes cannot jump unexpectedly.",
+        "Overage handling & SLA: ask whether crossing API, record, or bandwidth caps auto-upgrades your tier, bills unit overages, sends advance warnings, or throttles live traffic. Confirm uptime SLA credits and support response times.",
+        "Currency confirmation: PressGannet flags vendors published in EUR rather than USD — DatoCMS (€149/mo ann / €199/mo monthly Professional), Prepr (€299/mo base), and Squidex (€19–€500/mo). Request written USD quotes and FX clauses before finance signs.",
+        "Self-hosted license renewals & legal checks: track recurring update renewals such as Craft CMS ($279 Team / $399 Pro yr 1 + $99/yr) and Statamic ($349 Pro yr 1 + $99/yr), and obtain legal sign-off on non-MIT terms like Directus (MSCL-1.0-GPL; check Open Innovation Grant eligibility), Webstudio (AGPL-3.0), and NocoDB (Sustainable Use)."
+      ]
+    },
+    {
+      "heading": "6. Migration Execution, Redirects & Rollback Readiness",
+      "paragraphs": [
+        "Content migrations rarely slip because of the API SDK; they slip because of unmapped legacy URLs, broken internal links, duplicate media files, and missing rollback plans. Run the migration like a timed release with verified recovery checkpoints.",
+        "Budget temporary overlap costs explicitly: during dual-run validation, you will pay for both the legacy platform and the new CMS (and for self-hosted options, typical hosting is excluded from OSS catalog prices — confirm cloud provider rates for staging and parallel clusters)."
+      ],
+      "bullets": [
+        "Content audit & pruning: inventory every legacy page, entry, locale, and attachment, archiving obsolete URLs instead of paying record limits to migrate dead content.",
+        "Schema & validation mapping: map old fields to new types (dates, relations, slugs, booleans, rich text) and test repeatable import scripts that can re-run cleanly without creating duplicate entries.",
+        "Media deduplication & URL rewrite: transfer original assets once, hash-check duplicates, and rewrite embedded body links to final production asset paths.",
+        "SEO & 301 redirect map: export canonical URLs, meta titles/descriptions, structured data, hreflang locale tags, and build a 1:1 redirect map covering every changed slug — test status codes before launch.",
+        "Editorial freeze & delta import: agree on a short content-freeze window with editors, run the final delta sync, and spot-check high-traffic pages, forms, and sitemaps on staging.",
+        "Rollback readiness: capture verified snapshots of both source and destination databases, retain DNS TTL lowered ahead of cutover, define clear go/no-go abort criteria, and confirm who can restore traffic to the legacy site within minutes."
+      ]
+    },
+    {
+      "heading": "7. Running a 2-Week Pilot & Weighted Procurement Scorecard",
+      "paragraphs": [
+        "Replace vendor slide decks with a short, hands-on pilot scored against identical acceptance criteria. Two weeks using 20 real entries exposes more risk than months of sales calls.",
+        "PressGannet provides a free sample Excel workbook (10 commercial and 6 open-source rows) to inspect formulas before purchasing, plus the $12 one-time Pro Procurement Workbook — a 5-sheet live-formula Excel covering verified commercial USD tiers, open-source licenses, dynamic calculator inputs, and a weighted RFP rubric. CMS vendors seeking priority verification of their pricing page and featured directory eligibility can submit via the $29 one-time Featured Vendor Listing."
+      ],
+      "bullets": [
+        "Pilot task 1 — Model & import: recreate your hardest nested content type and import 20 real legacy items with images and internal links.",
+        "Pilot task 2 — Multi-locale & preview: create drafts across 2–3 locales, preview on a staging frontend, and test role permissions with a non-technical editor.",
+        "Pilot task 3 — Publish, webhook & rollback: trigger a webhook rebuild, publish changes, verify edge update timing, and roll one entry back to a previous revision.",
+        "Pilot task 4 — Export round-trip: export all pilot entries, schemas, and media back out to confirm you are not locked into proprietary storage.",
+        "Suggested weighted scorecard categories: 3-year total cost & overage predictability, export & exit ease, editorial workflow UX, API/webhook reliability, security & license compliance, and internal team stack fit."
+      ]
+    }
+  ]
+}

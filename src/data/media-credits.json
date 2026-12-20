@@ -1,0 +1,1136 @@
+[
+  {
+    "slug": "contentful",
+    "name": "Contentful",
+    "source": "https://www.contentful.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "sanity",
+    "name": "Sanity",
+    "source": "https://www.sanity.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "strapi",
+    "name": "Strapi",
+    "source": "https://strapi.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "directus",
+    "name": "Directus",
+    "source": "https://directus.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "payload",
+    "name": "Payload CMS",
+    "source": "https://payloadcms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "storyblok",
+    "name": "Storyblok",
+    "source": "https://www.storyblok.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "datocms",
+    "name": "DatoCMS",
+    "source": "https://www.datocms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "hygraph",
+    "name": "Hygraph",
+    "source": "https://hygraph.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "prismic",
+    "name": "Prismic",
+    "source": "https://prismic.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "builder-io",
+    "name": "Builder.io",
+    "source": "https://www.builder.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "contentstack",
+    "name": "Contentstack",
+    "source": "https://www.contentstack.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "kontent-ai",
+    "name": "Kontent.ai",
+    "source": "https://kontent.ai",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "buttercms",
+    "name": "ButterCMS",
+    "source": "https://buttercms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "cosmic",
+    "name": "Cosmic",
+    "source": "https://www.cosmicjs.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "agility-cms",
+    "name": "Agility CMS",
+    "source": "https://agilitycms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "uniform",
+    "name": "Uniform",
+    "source": "https://uniform.dev",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "magnolia",
+    "name": "Magnolia",
+    "source": "https://www.magnolia-cms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "sitecore",
+    "name": "Sitecore XM Cloud",
+    "source": "https://www.sitecore.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "optimizely",
+    "name": "Optimizely CMS",
+    "source": "https://www.optimizely.com/products/content-management/",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "acquia",
+    "name": "Acquia CMS",
+    "source": "https://www.acquia.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "pantheon",
+    "name": "Pantheon",
+    "source": "https://pantheon.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "kentico",
+    "name": "Xperience by Kentico",
+    "source": "https://www.kentico.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "ibexa",
+    "name": "Ibexa DXP",
+    "source": "https://www.ibexa.co",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "coremedia",
+    "name": "CoreMedia",
+    "source": "https://www.coremedia.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "crownpeak",
+    "name": "Crownpeak",
+    "source": "https://www.crownpeak.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "dotcms",
+    "name": "dotCMS",
+    "source": "https://www.dotcms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "craftercms",
+    "name": "CrafterCMS",
+    "source": "https://craftercms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "jahia",
+    "name": "Jahia",
+    "source": "https://www.jahia.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "progress-sitefinity",
+    "name": "Progress Sitefinity",
+    "source": "https://www.progress.com/sitefinity-cms",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "umbraco-heartcore",
+    "name": "Umbraco Heartcore",
+    "source": "https://umbraco.com/products/umbraco-heartcore/",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "orchard-core",
+    "name": "Orchard Core",
+    "source": "https://www.orchardcore.net",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "ghost",
+    "name": "Ghost",
+    "source": "https://ghost.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "webflow-cms",
+    "name": "Webflow CMS",
+    "source": "https://webflow.com/cms",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "framer-cms",
+    "name": "Framer CMS",
+    "source": "https://www.framer.com/cms/",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "plasmic",
+    "name": "Plasmic",
+    "source": "https://www.plasmic.app",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "makeswift",
+    "name": "Makeswift",
+    "source": "https://www.makeswift.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "webstudio",
+    "name": "Webstudio",
+    "source": "https://webstudio.is",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "puck",
+    "name": "Puck",
+    "source": "https://puckeditor.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "grapesjs",
+    "name": "GrapesJS",
+    "source": "https://grapesjs.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "craft-cms",
+    "name": "Craft CMS",
+    "source": "https://craftcms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "statamic",
+    "name": "Statamic",
+    "source": "https://statamic.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "kirby",
+    "name": "Kirby CMS",
+    "source": "https://getkirby.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "grav",
+    "name": "Grav",
+    "source": "https://getgrav.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "wintercms",
+    "name": "Winter CMS",
+    "source": "https://wintercms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "octobercms",
+    "name": "October CMS",
+    "source": "https://octobercms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "processwire",
+    "name": "ProcessWire",
+    "source": "https://processwire.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "silverstripe",
+    "name": "Silverstripe CMS",
+    "source": "https://www.silverstripe.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "typo3",
+    "name": "TYPO3",
+    "source": "https://typo3.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "drupal",
+    "name": "Drupal",
+    "source": "https://www.drupal.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "wpgraphql",
+    "name": "WPGraphQL",
+    "source": "https://www.wpgraphql.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "tinacms",
+    "name": "TinaCMS",
+    "source": "https://tina.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "decap-cms",
+    "name": "Decap CMS",
+    "source": "https://decapcms.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "sveltia-cms",
+    "name": "Sveltia CMS",
+    "source": "https://github.com/sveltia/sveltia-cms",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "pages-cms",
+    "name": "Pages CMS",
+    "source": "https://pagescms.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "keystatic",
+    "name": "Keystatic",
+    "source": "https://keystatic.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "cloudcannon",
+    "name": "CloudCannon",
+    "source": "https://cloudcannon.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "outstatic",
+    "name": "Outstatic",
+    "source": "https://outstatic.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "siteleaf",
+    "name": "Siteleaf",
+    "source": "https://www.siteleaf.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "frontaid",
+    "name": "FrontAid",
+    "source": "https://frontaid.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "spinal",
+    "name": "Spinal CMS",
+    "source": "https://spinalcms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "front-matter-cms",
+    "name": "Front Matter CMS",
+    "source": "https://frontmatter.codes",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "quartz",
+    "name": "Quartz",
+    "source": "https://quartz.jzhao.xyz",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "publii",
+    "name": "Publii",
+    "source": "https://getpublii.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "jekyll",
+    "name": "Jekyll",
+    "source": "https://jekyllrb.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "hugo",
+    "name": "Hugo",
+    "source": "https://gohugo.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "eleventy",
+    "name": "Eleventy",
+    "source": "https://www.11ty.dev",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "astro-content",
+    "name": "Astro Content Collections",
+    "source": "https://astro.build",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "keystonejs",
+    "name": "KeystoneJS",
+    "source": "https://keystonejs.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "squidex",
+    "name": "Squidex",
+    "source": "https://squidex.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "cockpit",
+    "name": "Cockpit CMS",
+    "source": "https://getcockpit.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "wagtail",
+    "name": "Wagtail",
+    "source": "https://wagtail.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "apostrophecms",
+    "name": "ApostropheCMS",
+    "source": "https://apostrophecms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "webiny",
+    "name": "Webiny",
+    "source": "https://www.webiny.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "sonicjs",
+    "name": "SonicJS",
+    "source": "https://sonicjs.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "pocketbase",
+    "name": "PocketBase",
+    "source": "https://pocketbase.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "appwrite",
+    "name": "Appwrite",
+    "source": "https://appwrite.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "flotiq",
+    "name": "Flotiq",
+    "source": "https://flotiq.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "crystallize",
+    "name": "Crystallize",
+    "source": "https://crystallize.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "prepr",
+    "name": "Prepr",
+    "source": "https://prepr.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "caisy",
+    "name": "Caisy",
+    "source": "https://caisy.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "wisp-cms",
+    "name": "Wisp CMS",
+    "source": "https://www.wisp.blog",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "dropinblog",
+    "name": "DropInBlog",
+    "source": "https://dropinblog.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "feather",
+    "name": "Feather",
+    "source": "https://feather.so",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "super-so",
+    "name": "Super.so",
+    "source": "https://super.so",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "basehub",
+    "name": "BaseHub",
+    "source": "https://basehub.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "marble-cms",
+    "name": "Marble",
+    "source": "https://marblecms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "zenblog",
+    "name": "Zenblog",
+    "source": "https://zenblog.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "hashnode-headless",
+    "name": "Hashnode Headless",
+    "source": "https://hashnode.com/headless",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "content-island",
+    "name": "Content Island",
+    "source": "https://contentisland.net",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "microcms",
+    "name": "microCMS",
+    "source": "https://microcms.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "kuroco",
+    "name": "Kuroco",
+    "source": "https://kuroco.app",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "takeshape",
+    "name": "TakeShape",
+    "source": "https://www.takeshape.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "contento",
+    "name": "Contento",
+    "source": "https://www.contento.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "storychief",
+    "name": "StoryChief",
+    "source": "https://storychief.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "bynder-cw",
+    "name": "Bynder Content Workflow",
+    "source": "https://www.bynder.com/en/products/content-workflow/",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "enonic",
+    "name": "Enonic",
+    "source": "https://enonic.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "zesty-io",
+    "name": "Zesty.io",
+    "source": "https://www.zesty.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "ingeniux",
+    "name": "Ingeniux",
+    "source": "https://www.ingeniux.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "cascade-cms",
+    "name": "Cascade CMS",
+    "source": "https://www.hannonhill.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "amplience",
+    "name": "Amplience",
+    "source": "https://amplience.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "shogun",
+    "name": "Shogun",
+    "source": "https://getshogun.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "pack-digital",
+    "name": "Pack Digital",
+    "source": "https://packdigital.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "tilda",
+    "name": "Tilda",
+    "source": "https://tilda.cc",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "duda",
+    "name": "Duda",
+    "source": "https://www.duda.co",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "versoly",
+    "name": "Versoly",
+    "source": "https://versoly.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "weweb",
+    "name": "WeWeb",
+    "source": "https://www.weweb.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "nordcraft",
+    "name": "Nordcraft",
+    "source": "https://nordcraft.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "vev",
+    "name": "Vev",
+    "source": "https://www.vev.design",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "ceros",
+    "name": "Ceros",
+    "source": "https://www.ceros.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "shorthand",
+    "name": "Shorthand",
+    "source": "https://shorthand.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "readymag",
+    "name": "Readymag",
+    "source": "https://readymag.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "cargo",
+    "name": "Cargo",
+    "source": "https://cargo.site",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "baserow",
+    "name": "Baserow",
+    "source": "https://baserow.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "nocodb",
+    "name": "NocoDB",
+    "source": "https://nocodb.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "teable",
+    "name": "Teable",
+    "source": "https://teable.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "seatable",
+    "name": "SeaTable",
+    "source": "https://seatable.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "bcms",
+    "name": "BCMS",
+    "source": "https://thebcms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "contentrain",
+    "name": "Contentrain",
+    "source": "https://contentrain.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "plone",
+    "name": "Plone",
+    "source": "https://plone.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "contao",
+    "name": "Contao",
+    "source": "https://contao.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "concrete-cms",
+    "name": "Concrete CMS",
+    "source": "https://www.concretecms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "expressionengine",
+    "name": "ExpressionEngine",
+    "source": "https://expressionengine.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "neos-cms",
+    "name": "Neos CMS",
+    "source": "https://www.neos.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "pimcore",
+    "name": "Pimcore",
+    "source": "https://pimcore.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "sulu",
+    "name": "Sulu CMS",
+    "source": "https://sulu.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "django-cms",
+    "name": "django CMS",
+    "source": "https://www.django-cms.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "bolt-cms",
+    "name": "Bolt CMS",
+    "source": "https://boltcms.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "twill",
+    "name": "Twill CMS",
+    "source": "https://twillcms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "filament-cms",
+    "name": "Filament",
+    "source": "https://filamentphp.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "alchemy-cms",
+    "name": "AlchemyCMS",
+    "source": "https://alchemy-cms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "camaleon",
+    "name": "Camaleon CMS",
+    "source": "https://camaleon.website",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "hexo",
+    "name": "Hexo",
+    "source": "https://hexo.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "vitepress",
+    "name": "VitePress",
+    "source": "https://vitepress.dev",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "velite",
+    "name": "Velite",
+    "source": "https://velite.js.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "vrite",
+    "name": "Vrite",
+    "source": "https://vrite.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "inblog",
+    "name": "Inblog",
+    "source": "https://inblog.ai",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "hyvor-blogs",
+    "name": "Hyvor Blogs",
+    "source": "https://blogs.hyvor.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "silex",
+    "name": "Silex",
+    "source": "https://www.silex.me",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "write-as",
+    "name": "Write.as",
+    "source": "https://write.as",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "micro-blog",
+    "name": "Micro.blog",
+    "source": "https://micro.blog",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "pika",
+    "name": "Pika",
+    "source": "https://pika.page",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "brightspot",
+    "name": "Brightspot",
+    "source": "https://www.brightspot.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "liferay",
+    "name": "Liferay DXP",
+    "source": "https://www.liferay.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "grapes-studio",
+    "name": "Grapes Studio",
+    "source": "https://app.grapesjs.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "docusaurus",
+    "name": "Docusaurus",
+    "source": "https://docusaurus.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "gatsby",
+    "name": "Gatsby",
+    "source": "https://www.gatsbyjs.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "wordpress-com",
+    "name": "WordPress.com",
+    "source": "https://wordpress.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "squarespace",
+    "name": "Squarespace",
+    "source": "https://www.squarespace.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "wix-studio",
+    "name": "Wix Studio",
+    "source": "https://www.wix.com/studio",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "notion-sites",
+    "name": "Notion Sites",
+    "source": "https://www.notion.com/product/sites",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "joomla",
+    "name": "Joomla",
+    "source": "https://www.joomla.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "bludit",
+    "name": "Bludit",
+    "source": "https://www.bludit.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "wonder-cms",
+    "name": "WonderCMS",
+    "source": "https://www.wondercms.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "textpattern",
+    "name": "Textpattern",
+    "source": "https://textpattern.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "keystone-alt",
+    "name": "Saleor",
+    "source": "https://saleor.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "revolt",
+    "name": "Lektor",
+    "source": "https://www.getlektor.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "pelican",
+    "name": "Pelican",
+    "source": "https://getpelican.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "mkdocs",
+    "name": "MkDocs",
+    "source": "https://www.mkdocs.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "zola",
+    "name": "Zola",
+    "source": "https://www.getzola.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "bridgetown",
+    "name": "Bridgetown",
+    "source": "https://www.bridgetownrb.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "middleman",
+    "name": "Middleman",
+    "source": "https://middlemanapp.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "lume",
+    "name": "Lume",
+    "source": "https://lume.land",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  }
+]
