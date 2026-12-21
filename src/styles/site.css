@@ -3,6 +3,7 @@
 @import "@fontsource-variable/instrument-sans";
 @import "@fontsource/ibm-plex-mono/400.css";
 @import "@fontsource/ibm-plex-mono/600.css";
+@import "remixicon/fonts/remixicon.css";
 
 :root {
   --pg-bg: #f3f5f4;
@@ -746,6 +747,85 @@ select {
   font-size: 13px;
   color: var(--pg-muted);
   line-height: 1.6;
+}
+
+/* 定价页划线原价、优惠标签、交付物清单与无边框全站会员横幅 */
+.pg-signin-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: var(--pg-radius);
+  background: var(--pg-tint);
+  margin-bottom: 20px;
+}
+
+.pg-price-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  margin: 10px 0 6px;
+}
+
+.pg-price-old {
+  font-family: var(--pg-font-mono);
+  font-size: 16px;
+  color: var(--pg-muted);
+  text-decoration: line-through;
+}
+
+.pg-promo-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--pg-pine-soft);
+  color: var(--pg-pine);
+  font-family: var(--pg-font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.pg-check-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13.5px;
+  color: var(--pg-ink);
+}
+
+.pg-check-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.pg-all-access {
+  margin-top: 22px;
+  padding: 20px 22px;
+  border-radius: var(--pg-radius);
+  background: var(--pg-pine-soft);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pg-all-access-eyebrow {
+  font-family: var(--pg-font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--pg-pine);
 }
 
 /* Discovery OSS band */

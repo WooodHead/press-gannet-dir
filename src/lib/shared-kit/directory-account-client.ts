@@ -143,7 +143,7 @@ export function createWindseedAccountHook(productId: string, fallbackOrigin: str
         };
         if (data.alreadyOwned) {
           await refresh();
-          return { ok: true };
+          return { ok: true as const, alreadyOwned: true as const };
         }
         const checkoutUrl = data.checkoutUrl || data.url;
         if (res.ok && checkoutUrl) {
@@ -151,13 +151,13 @@ export function createWindseedAccountHook(productId: string, fallbackOrigin: str
             const host = new URL(checkoutUrl).hostname.toLowerCase();
             if (host === "dodopayments.com" || host.endsWith(".dodopayments.com")) {
               window.location.href = checkoutUrl;
-              return { ok: true };
+              return { ok: true as const, alreadyOwned: false as const };
             }
           } catch {
             // 忽略异常结账地址
           }
         }
-        return { ok: false, error: data.error || "Unable to start checkout right now." };
+        return { ok: false as const, alreadyOwned: false as const, error: data.error || "Unable to start checkout right now." };
       },
       [account.windseedOrigin, refresh]
     );
